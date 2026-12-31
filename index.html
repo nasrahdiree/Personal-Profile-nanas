@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nasrah Dira Aulika · Marketing, Administration, Digital Business</title>
+<meta name="description" content="Portofolio Nasrah Dira Aulika (Nanas): marketing, administrasi, dan bisnis digital. Pengalaman di PT Teknologi Asianta Group dan Alfamart.">
+<meta name="theme-color" content="#BAB6B3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 12C13 8 9 7 8 3c4 0 6 2 8 5 2-3 4-5 8-5-1 4-5 5-8 9z' fill='%232f7d4f' stroke='%231E1B1C' stroke-width='2' stroke-linejoin='round'/%3E%3Cellipse cx='16' cy='21' rx='8' ry='9.5' fill='%23FFC21A' stroke='%231E1B1C' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="lompat" href="#mixer">Langsung ke isi</a>
+
+<header id="atas">
+  <a class="merek" href="#studio" aria-label="Nanas, kembali ke atas">Nanas</a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="#tentang">Tentang</a><a href="#pengalaman">Pengalaman</a><a href="#mixer">Skill</a><a href="#pendidikan">Pendidikan</a><a href="#playlist">Playlist</a><a href="#kontak">Kontak</a>
+  </nav>
+  <button id="suara" type="button" aria-pressed="false" aria-label="Suara"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="suara-t">Nyalain musik</span></button>
+  <button id="buka" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+<section id="studio" class="film" aria-label="Studio Nanas">
+  <div class="layar">
+    <div id="pg" class="panggung">
+      <img class="dasar" src="assets/siang.webp" alt="Studio musik kecil dengan meja kayu, turntable, drum machine, synthesizer, mik, laptop, dan nanas berkacamata">
+      <img class="dasar mlm" src="assets/malam.webp" alt="">
+      <div id="nanas" class="sp"></div>
+      <img class="depan" src="assets/meja-siang.webp" alt="">
+      <img class="depan mlm" src="assets/meja-malam.webp" alt="">
+      <h1 class="papan" aria-label="Nasrah Dira Aulika"></h1>
+      <svg id="garis" viewBox="0 0 1344 756" aria-hidden="true"></svg>
+      <div id="alat"></div>
+      <p id="bubble" class="bubble" aria-live="polite"></p>
+    </div>
+    <div class="papan-hp" aria-hidden="true"></div>
+    <div id="pesta" aria-hidden="true"></div>
+
+    <div id="cerita-lyr" aria-hidden="true">
+      <div id="atas-foto"></div><div id="kertas"></div>
+      <canvas id="piring"></canvas>
+      <div id="benda"></div>
+      <div id="jalan" class="sp"></div>
+    </div>
+    <div id="cerita-teks"></div>
+  </div>
+  <span id="cerita" class="jangkar"></span>
+</section>
+
+<section id="tentang" data-tema="putih">
+  <div class="wadah tentang">
+    <div class="tentang-kiri">
+      <p class="label">Tentang aku</p>
+      <h2>Kenalan lebih dekat.</h2>
+      <div id="tentang-isi"></div>
+      <ul id="hobi" class="hobi" aria-label="Hobi"></ul>
+    </div>
+    <div class="tentang-kanan">
+      <div class="kartu">
+        <div class="kartu-atas"><span>Kartu kenalan</span><img src="assets/b-nanas.webp" alt="" width="70" height="70"></div>
+        <dl id="diri"></dl>
+      </div>
+      <blockquote class="jurnal"><span class="kecil">dari jurnal Nanas</span><p id="catatan"></p></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="pengalaman" data-tema="gelap">
+  <div class="wadah">
+    <div class="kepala"><h2>Pengalaman</h2>
+    <p class="lead">Dari meja kasir sampai meja presentasi.</p></div>
+    <div id="kerja" class="kerja"></div>
+    <blockquote class="tujuan"><span class="kecil">Tujuan karier</span><p id="tujuan"></p></blockquote>
+  </div>
+</section>
+
+<section id="mixer" data-tema="kuning">
+  <div class="wadah mixer">
+    <div class="mixer-kiri">
+      <h2>Enam skill,<br>satu lagu.</h2>
+      <p class="lead">Geser fadernya. Tiap lapisan musik itu satu skill yang aku bawa ke kerjaan.</p>
+      <p class="label teknis-j">Tools</p><ul id="teknis" class="teknis"></ul>
+      <div class="dj"><div id="dj" class="sp"></div></div>
+    </div>
+    <div class="meja-mixer">
+      <div id="fader"></div>
+      <div class="mixer-tombol"><button type="button" class="tbl" id="mix-semua">Nyalain semua</button><button type="button" class="tbl kosong" id="mix-mati">Kosongin</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="demo" data-tema="gelap" hidden>
+  <div class="wadah">
+    <div class="kepala"><h2>Demo tape</h2>
+    <p class="lead">Ide campaign yang belum dirilis. Side A masalahnya, side B idenya.</p></div>
+    <div class="dek">
+      <div class="pemutar">
+        <div class="kaset-3d" id="k3d"><div class="sisi muka"></div><div class="sisi balik"></div></div>
+        <div id="demo-n" class="sp"></div>
+      </div>
+      <div class="kertas-kaset">
+        <p id="d-untuk" class="untuk"></p><h3 id="d-judul"></h3>
+        <div class="ab" role="tablist" aria-label="Sisi kaset"><button role="tab" type="button" data-s="a" aria-selected="true">Side A: masalah</button><button role="tab" type="button" data-s="b" aria-selected="false">Side B: ide</button></div>
+        <p id="d-isi" aria-live="polite"></p>
+      </div>
+      <div id="rak" class="rak" role="group" aria-label="Pilih kaset"></div>
+    </div>
+  </div>
+</section>
+
+<section id="pendidikan" data-tema="pink">
+  <div class="wadah">
+    <h2>Pendidikan &amp; sertifikasi</h2>
+    <div class="didik">
+      <div class="kol" id="sekolah"></div>
+      <div class="kol"><h3>Pelatihan &amp; sertifikasi</h3><ul id="latih"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="kantor" data-tema="putih">
+  <div class="wadah kantor">
+    <div class="kantor-atas">
+      <div><p class="label">Tempat aku kerja</p><h2>PT Teknologi Asianta Group</h2></div>
+      <div><p id="kantor-lead" class="lead"></p><p id="kantor-isi"></p></div>
+    </div>
+    <div id="kantor-angka" class="kantor-angka"></div>
+    <div id="kantor-kolom" class="kantor-kolom"></div>
+    <a id="kantor-link" class="tbl" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<section id="playlist" data-tema="hijau">
+  <div class="wadah">
+    <div class="kepala"><h2>Playlist Nanas</h2>
+    <p class="lead">Yang paling sering muter di earphone-ku. Klik piringannya.</p></div>
+    <ul id="piringan" class="piringan"></ul>
+    <p id="andalan" class="andalan"></p>
+  </div>
+</section>
+
+<section id="photobox" data-tema="pink">
+  <div class="wadah pb">
+    <div class="pb-kiri">
+      <h2>Photobox</h2>
+      <p class="lead">Pilih ekspresi, jepret tiga kali, bawa pulang stripnya.</p>
+      <div id="eks" class="eks" role="group" aria-label="Ekspresi"></div>
+      <div class="pb-bawah"><div id="latar" class="latar" role="group" aria-label="Warna latar"></div>
+      <button type="button" class="tbl" id="jepret">Jepret</button><button type="button" class="tbl kosong" id="simpan" disabled>Simpan strip</button></div>
+    </div>
+    <div class="pb-bilik"><div class="kaca" id="kaca"><div id="pb-n" class="sp"></div><div id="kilat"></div></div></div>
+    <canvas id="strip" width="420" height="1240" aria-label="Strip foto"></canvas>
+  </div>
+</section>
+
+<section id="kontak" data-tema="malam">
+  <div id="pg2" class="panggung">
+    <img class="dasar" src="assets/malam.webp" alt="" loading="lazy">
+    <div id="nanas2" class="sp"></div>
+    <img class="depan" src="assets/meja-malam.webp" alt="" loading="lazy">
+  </div>
+  <form id="form" class="nota" novalidate>
+    <h2>Yuk, ngobrol!</h2>
+    <p id="lagu-req" class="lagu-req"></p>
+    <label>Nama kamu<input name="nama" autocomplete="name" placeholder="Siapa nih?"></label>
+    <fieldset><legend>Lagi butuh apa?</legend><div id="butuh"></div></fieldset>
+    <label>Ceritain dikit<textarea name="pesan" rows="3" placeholder="Brand-nya apa, maunya gimana"></textarea></label>
+    <div class="nota-t"><button class="tbl" type="submit">Kirim lewat WhatsApp</button><button class="tbl kosong" type="button" id="salin">Salin pesannya</button></div>
+    <p id="nota-info" role="status"></p>
+    <ul id="sosial"></ul>
+  </form>
+  <footer>Nasrah Dira Aulika. Makasih udah mampir.</footer>
+</section>
+</main>
+
+<script src="isi.js"></script>
+<script src="pribadi.js"></script>
+<script src="assets/garis.js"></script>
+<script src="assets/pose.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="musik.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
